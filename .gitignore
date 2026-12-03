@@ -1,0 +1,29 @@
+# Build artifacts
+*.apk
+*.apk.orig
+*.apk.idsig
+*.keystore
+*.log
+
+# Extracted/decoded files
+cowevolution_extracted/
+cowevolution_decoded*/
+cowevolution_patched*.apk
+cowevolution_signed*.apk
+apk_temp/
+.harness/
+
+# Lua decompiler
+luajit-decompiler/
+luajit-decompiler-v2/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large files (>100MB) - use Git LFS if needed
+# CowEvolution_NoAds.apk
